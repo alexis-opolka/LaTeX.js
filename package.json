@@ -83,7 +83,7 @@
     "@codemirror/view": "6.x",
     "vue-codemirror": "6.1.x",
     "stylus": "0.59.x",
-    "rollup": "3.20.x",
+    "rollup": "4.59.x",
     "@rollup/plugin-commonjs": "24.1.x",
     "@rollup/plugin-node-resolve": "15.0.x",
     "@rollup/plugin-terser": "0.4.x",
